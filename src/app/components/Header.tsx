@@ -40,7 +40,7 @@ const Header = () => {
           <span>Software Engineer</span>
         </div>
         <div className="w-1/3 hidden md:block">
-          <span>Sacramento, CA</span>
+          <span>West Sacramento, CA</span>
         </div>
       </div>
       <div className="mx-auto max-w-[98%] border-b border-zinc-800 border-opacity-50"></div>

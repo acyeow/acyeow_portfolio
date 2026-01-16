@@ -29,7 +29,7 @@ const HeroAbout = () => {
       .{/* Social Link Buttons */}
       <div className="grid grid-cols-2 gap-2 mt-4">
         <a
-          href="https://www.linkedin.com/in/andrew-yeow-597542247/"
+          href="https://www.linkedin.com/in/andrewcyeow/"
           target="_blank"
           rel="noopener noreferrer"
           className="rounded-xs flex items-center justify-between py-2 px-3 text-zinc-400 text-[0.75rem] font-medium uppercase hover:text-green-200 transition-colors duration-200 bg-zinc-800 hover:bg-zinc-700"
